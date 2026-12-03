@@ -52,6 +52,7 @@
 !/fabrication/**/*.gbr
 !/fabrication/**/*.drl
 !/fabrication/**/*.pdf
+!/fabrication/*.sh
 
 # ---------- explicitly excluded, even if a rule above would match ----------
 # Unreferenced logo graphic sitting in a footprint library (kept on disk, not in git)
@@ -93,3 +94,5 @@ Thumbs.db
 /fabrication/_arsip_lama/
 /fabrication/_preview/
 /fabrication/**/bak_*/
+# dated JLCPCB packages from make_jlcpcb_release.sh - regenerate from the tagged commit
+/fabrication/JLCPCB_*/
