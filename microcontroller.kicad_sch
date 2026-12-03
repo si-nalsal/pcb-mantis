@@ -17931,7 +17931,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "65a0dc2a-e36e-4ee5-8def-2a7e5e572cda")
 		(property "Reference" "R14"

@@ -18858,7 +18858,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_GH_BM06B-GHS-TBT_1x06-1MP_P1.25mm_Vertical"
+		(property "Footprint" "Connector_Molex:Molex_CLIK-Mate_502443-0670_1x06-1MP_P2.00mm_Vertical"
 			(at 146.05 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -18869,7 +18869,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.molex.com/en-us/products/part-detail/5024430670"
 			(at 146.05 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -18891,7 +18891,7 @@
 				)
 			)
 		)
-		(property "MPN" "BM06B-GHS-TBT(LF)(SN)"
+		(property "MPN" "502443-0670"
 			(at 146.05 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -18902,7 +18902,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C189892"
+		(property "LCSC" "C587926"
 			(at 146.05 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -19629,7 +19629,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_GH_BM06B-GHS-TBT_1x06-1MP_P1.25mm_Vertical"
+		(property "Footprint" "Connector_Molex:Molex_CLIK-Mate_502443-0670_1x06-1MP_P2.00mm_Vertical"
 			(at 91.44 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -19640,7 +19640,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.molex.com/en-us/products/part-detail/5024430670"
 			(at 91.44 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -19662,7 +19662,7 @@
 				)
 			)
 		)
-		(property "MPN" "BM06B-GHS-TBT(LF)(SN)"
+		(property "MPN" "502443-0670"
 			(at 91.44 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -19673,7 +19673,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C189892"
+		(property "LCSC" "C587926"
 			(at 91.44 114.3 0)
 			(hide yes)
 			(show_name no)
